@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+results/
+*.png
+!ADTSR.png
+*.jpg
+*.jpeg
+*.webp
+*.safetensors
+*.pt
+*.pth
+*.ckpt
