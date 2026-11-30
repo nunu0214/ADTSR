@@ -1,6 +1,6 @@
-# ADTSR
+# ADTSR: Activating Intermediate Layers in Diffusion Transformers for One-Step Real-World Image Super-Resolution
 
-![ADTSR logo](ADTSR.png)
+![ADTSR logo](assets/ADTSR.png)
 
 This repository contains **4× image super-resolution inference code** for two local base models: **Z-Image** and **FLUX.3**. Each entry point processes the images in one input directory and writes same-name PNG files to an output directory.
 
@@ -11,9 +11,10 @@ This repository contains **4× image super-resolution inference code** for two l
 | `infer_z.py` | Z-Image inference, with latent tiling for larger images |
 | `infer_f.py` | FLUX.3 inference on the full image |
 | `models/` | Model wrappers, LoRA loading, loop logic, and inference utilities |
+| `assets/` | Images used in this README |
 | `requirements.txt` | Python dependencies |
 
-The repository contains **code only**. Base-model files, trained LoRA checkpoints, input images, and generated results must be supplied locally.
+Base-model files, trained LoRA checkpoints, input images, and generated results must be supplied locally.
 
 ## Requirements
 
