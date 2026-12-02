@@ -16,6 +16,8 @@ pip install -r requirements.txt
 
 ## 🚀 Quick Inference
 
+[Download LoRA weights](https://huggingface.co/Nunuvv/ADTSR)
+
 ```bash
 python infer_z.py --input_dir /path/to/inputs --output_dir /path/to/outputs --zimage_path /path/to/zimage --lora_path /path/to/zimage_checkpoint
 python infer_f.py --input_dir /path/to/inputs --output_dir /path/to/outputs --flux3_path /path/to/flux3 --lora_path /path/to/flux3_checkpoint
