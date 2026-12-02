@@ -47,10 +47,10 @@ Put the low-resolution images in `./inputs`. Run the command for the model whose
 
 ```bash
 # Z-Image
-python infer_z.py --input_dir ./inputs --output_dir ./outputs/zimage --zimage_path ./checkpoints/Z-Image --lora_path /path/to/zimage/weight-N
+python infer_z.py --input_dir ./inputs --output_dir ./outputs/zimage --zimage_path ./checkpoints/Z-Image --lora_path /path/to/zimage/lora
 
 # FLUX.3 Image Klein Base
-python infer_f.py --input_dir ./inputs --output_dir ./outputs/flux3 --flux3_path ./checkpoints/flux-3-image-klein-base --lora_path /path/to/flux3/weight-N
+python infer_f.py --input_dir ./inputs --output_dir ./outputs/flux3 --flux3_path ./checkpoints/flux-3-image-klein-base --lora_path /path/to/flux3/lora
 ```
 
 ## 🤗 Training[TODO]
