@@ -9,7 +9,7 @@
 ## 🔧 Environment
 
 ```bash
-conda create -n adtsr python=3.10 -y
+conda create -n adtsr python=3.12 -y
 conda activate adtsr
 pip install -r requirements.txt
 ```
