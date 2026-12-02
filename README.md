@@ -1,6 +1,6 @@
 # ADTSR: Activating Intermediate Layers in Diffusion Transformers for One-Step Real-World Image Super-Resolution
 
-![ADTSR logo](assets/ADTSR.png)
+<img src="assets/ADTSR.png" alt="ADTSR logo" width="70%">
 
 ## 👀Results
 
