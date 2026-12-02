@@ -1,5 +1,7 @@
 # ADTSR: Activating Intermediate Layers in Diffusion Transformers for One-Step Real-World Image Super-Resolution
 
+![ADTSR logo](assets/ADTSR.png)
+
 ## 👀Results
 
 ![ADTSR results](assets/results.jpg)
@@ -7,7 +9,9 @@
 ## 🔧 Environment
 
 ```bash
-python -m pip install -r requirements.txt
+conda create -n adtsr python=3.10 -y
+conda activate adtsr
+pip install -r requirements.txt
 ```
 
 ## 🚀 Quick Inference
